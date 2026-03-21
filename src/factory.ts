@@ -20,6 +20,7 @@ import {ReleaserConfig} from './manifest';
 import {BaseStrategyOptions} from './strategies/base';
 import {Bazel} from './strategies/bazel';
 import {Dart} from './strategies/dart';
+import {Debian} from './strategies/debian';
 import {DotnetYoshi} from './strategies/dotnet-yoshi';
 import {Elixir} from './strategies/elixir';
 import {Expo} from './strategies/expo';
@@ -110,6 +111,7 @@ const releasers: Record<string, ReleaseBuilder> = {
   helm: options => new Helm(options),
   elixir: options => new Elixir(options),
   dart: options => new Dart(options),
+  debian: options => new Debian(options),
   bazel: options => new Bazel(options),
 };
 
